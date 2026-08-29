@@ -1,0 +1,12 @@
+/.godot/
+/.tools/
+/build/
+/dist/
+/game/.godot/
+/game/.mono/
+/game/bin/
+/game/obj/
+/server/node_modules/
+/server/coverage/
+*.tmp
+*.log
